@@ -1,16 +1,13 @@
-## Hi there 👋
+## Snehil Sahay
 
-<!--
-**sahaysnehil22/sahaysnehil22** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer building LLM agents and evals, plus WhatsApp/voice automation, with Python/FastAPI and TypeScript.
 
-Here are some ideas to get you started:
+**Shipped work**
+- Live trading alert bot — real-time market alerts delivered to users (private codebase).
+- [QORI traceability](https://qori-traceability.vercel.app) — traceability product, live on the web.
+- [Altamira CRM](https://altamira-crm-beta.vercel.app) — CRM, live on the web.
+- [Accountant AI](https://accountant-ai-red.vercel.app) — AI accounting tool, live on the web.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently contributing to the Inspect ecosystem, with a focus on LLM evaluation.
+
+Based in Bhopal, India. Contact: [LinkedIn](https://www.linkedin.com/in/snehil-sahay-431507393)
