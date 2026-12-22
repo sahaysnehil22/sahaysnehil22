@@ -13,7 +13,7 @@ Sophomore building LLM agents and evals, plus WhatsApp/voice automation, with Py
 - traceroot — accessibility, docs, detector-enqueue retry and fixes: [#3882](https://github.com/traceroot-ai/traceroot/pull/3882), [#3883](https://github.com/traceroot-ai/traceroot/pull/3883), [#3884](https://github.com/traceroot-ai/traceroot/pull/3884), [#4007](https://github.com/traceroot-ai/traceroot/pull/4007), [#4008](https://github.com/traceroot-ai/traceroot/pull/4008), [#4009](https://github.com/traceroot-ai/traceroot/pull/4009), [#4010](https://github.com/traceroot-ai/traceroot/pull/4010), [#4011](https://github.com/traceroot-ai/traceroot/pull/4011), [#4062](https://github.com/traceroot-ai/traceroot/pull/4062) (all open)
 - Haystack — duplicate document IDs: [#14306](https://github.com/deepset-ai/haystack/pull/14306) (open)
 - Resend — error statusCode and baseUrl normalisation: [#1250](https://github.com/resend/resend-node/pull/1250), [#1255](https://github.com/resend/resend-node/pull/1255) (open)
-- API Dash — Params-tab query override: [#2033](https://github.com/foss42/apidash/pull/2033) (open)
+- Apache Arrow ADBC — Python DBAPI autocommit: [#5157](https://github.com/apache/arrow-adbc/pull/5157) (open)
 - Kubeflow SDK — TrialConfig validation: [#1098](https://github.com/kubeflow/sdk/pull/1098) (open)
 - Notion SDK — UUID extraction: [#867](https://github.com/makenotion/notion-sdk-js/pull/867) (open)
 - LiveKit Agents JS — Hindi sentence tokenizer: [#3248](https://github.com/livekit/agents-js/pull/3248) (open)
