@@ -15,6 +15,7 @@ Sophomore building LLM agents and evals, plus WhatsApp/voice automation, with Py
 - Resend — error statusCode and baseUrl normalisation: [#1250](https://github.com/resend/resend-node/pull/1250), [#1255](https://github.com/resend/resend-node/pull/1255) (open)
 - Apache Arrow ADBC — Python DBAPI autocommit: [#5157](https://github.com/apache/arrow-adbc/pull/5157) (open)
 - Kubeflow SDK — TrialConfig validation: [#1098](https://github.com/kubeflow/sdk/pull/1098) (open)
+- API Dash — preserve urlencoded bodies on Insomnia import: [#2059](https://github.com/foss42/apidash/pull/2059) (open)
 - Notion SDK — UUID extraction: [#867](https://github.com/makenotion/notion-sdk-js/pull/867) (open)
 - LiveKit Agents JS — Hindi sentence tokenizer: [#3248](https://github.com/livekit/agents-js/pull/3248) (open)
 - MCP TypeScript SDK — trailing-dot hostname validation: [#3349](https://github.com/modelcontextprotocol/typescript-sdk/pull/3349) (open)
